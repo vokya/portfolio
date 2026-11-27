@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuafi Roastery — Case Study | Anna Vokounova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-top">
+      <a href="index.html" class="header-name">Anna Vokounova</a>
+      <span class="header-label">Product design portfolio</span>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About Me</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="mobile-menu">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About Me</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+  </div>
+  <div class="header-spacer"></div>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <p class="section-label">Case Study / Specialty Coffee E-Shop</p>
+    <h1 class="cs-hero-title">Specialty coffee made&nbsp;simple.</h1>
+    <p class="cs-hero-subtitle">Designing a product page for a fictional coffee roastery that helps both casual and experienced coffee lovers find the right beans, without the jargon.</p>
+    <div class="cs-meta">
+      <div class="cs-meta-item"><label>Research methods</label><span>In-depth interviews (4),<br>Persona, Prototyping</span></div>
+      <div class="cs-meta-item"><label>Tools</label><span>Figma, Claude Code, Vercel</span></div>
+      <div class="cs-meta-item"><label>Timeline</label><span>UX/UI Course, 2026</span></div>
+      <div class="cs-meta-item"><label>Type</label><span>UX/UI Course Final Project</span></div>
+    </div>
+  </section>
+
+  <div style="background:#0A5C3C; margin-left:-180px; margin-right:-180px; padding:48px 180px; display:flex; flex-direction:column; align-items:center; gap:14px;">
+    <div class="cs-scroll-frame" tabindex="0" role="region" aria-label="Full Cuafi Roastery product page, scrollable">
+      <img src="images/88f9a3e5351748f4971ef459876c8666.jpg" alt="Full Cuafi Roastery product page: product, specifications, reviews, quiz and footer" style="width:100%; height:auto; display:block;">
+    </div>
+    <p style="font-size:13px; color:#E1F1DB; margin:0;">Scroll inside the page to explore</p>
+    <style>
+      .cs-scroll-frame { width:100%; max-width:720px; height:470px; overflow-y:auto; overflow-x:hidden; border-radius:8px; box-shadow:0 8px 32px rgba(0,0,0,0.15); scrollbar-width:thin; scrollbar-color:#409973 transparent; -webkit-overflow-scrolling:touch; }
+      .cs-scroll-frame::-webkit-scrollbar { width:6px; }
+      .cs-scroll-frame::-webkit-scrollbar-thumb { background:#409973; border-radius:3px; }
+      @media (max-width:768px) { .cs-scroll-frame { height:380px; } }
+    </style>
+  </div>
+
+  <div class="cs-divider"></div>
+
+  <!-- Challenge -->
+  <section class="cs-section">
+    <p class="section-label">The Challenge</p>
+    <div class="cs-two-col">
+      <p class="cs-statement">People pick coffee by taste. But most e-shops filter by origin and variety.</p>
+      <div class="cs-detail">
+        <p>Casual coffee drinkers knew what they liked - bitter, chocolatey, no acidity - but were overwhelmed by specialty terminology like processing method or variety.</p>
+        <p>The shop also had to serve experienced buyers who want origin and roast detail, without making the page feel complicated for beginners.</p>
+        <p>The risk of wasting money on unfamiliar, expensive coffee was a real barrier to trying specialty beans for the first time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="cs-section cs-section--tight" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:60px 360px 72px; max-width:none;">
+    <p class="section-label">Research / In-Depth Interviews</p>
+    <div class="cs-stats">
+      <div class="cs-stat">
+        <div class="cs-stat-num">4</div>
+        <p class="cs-stat-desc">in-depth interviews with regular coffee drinkers aged 25–35</p>
+      </div>
+      <div class="cs-stat">
+        <div class="cs-stat-num">2</div>
+        <p class="cs-stat-desc">key insights: people choose by taste, and fear wasting money</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Persona -->
+  <section class="cs-section cs-section--tight" style="background:#fff; margin-left:-180px; margin-right:-180px; margin-top:-40px; padding:0 360px 72px; max-width:none;">
+    <div style="width:100%; background:#f3f0e9; border-radius:4px; padding:32px 40px; display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:48px; align-items:start;">
+      <div>
+        <p class="cs-persona-list-title">Persona</p>
+        <h3 class="cs-persona-name" style="margin-bottom:6px;">Martin, 33</h3>
+        <p style="font-size:13px; line-height:20px; color:#6d6b63; margin-bottom:20px;">Regular coffee drinker. Knows what he likes, but not the vocabulary.</p>
+        <p style="font-size:18px; font-weight:500; line-height:26px; letter-spacing:-0.3px;">“I want to drink good coffee, but I don’t want choosing it to feel like science.”</p>
+      </div>
+      <div>
+        <p class="cs-persona-list-title">Wants</p>
+        <ul class="cs-persona-list">
+          <li style="font-size:13px; line-height:20px; padding:0 0 12px;">To choose by taste: bitter, chocolatey, no acidity</li>
+          <li style="font-size:13px; line-height:20px; padding:0 0 12px;">To pick the right beans for his brewing method</li>
+          <li style="font-size:13px; line-height:20px; padding:0;">A low-risk way to try better coffee</li>
+        </ul>
+      </div>
+      <div>
+        <p class="cs-persona-list-title">Struggles</p>
+        <ul class="cs-persona-list">
+          <li style="font-size:13px; line-height:20px; padding:0 0 12px;">Terms like “flavor profile”, “processing method” and “100% Arabica”</li>
+          <li style="font-size:13px; line-height:20px; padding:0;">Fear of paying for coffee that turns out too acidic</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Key Decisions -->
+  <section class="cs-section">
+    <p class="section-label">Key Decisions</p>
+    <h2 class="cs-section-title">Three decisions shaped the product page.</h2>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Lead with taste, not origin</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>All respondents could describe what they like (bitter, chocolatey, no acidity) but were confused by terms like “flavor profile” or “processing method”.</p>
+          <p>Taste chips and a one-line description of the cup lead the page. Origin and process are still there, but smaller and further down.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before (typical e-shop)</p>
+            <p class="cs-comparison-sublabel">Origin first, the way specialty coffee is usually listed</p>
+            <div class="cs-comparison-box">
+              <div style="font-size:14px; font-weight:500; margin-bottom:8px;">Beansmiths Brazil Diamond</div>
+              <div style="font-size:12px; color:#6d6b63; margin-bottom:4px;">Origin: Minas Gerais, Brazil · Variety: 100% Arabica · Processing method: Natural</div>
+              <div style="font-size:12px; color:#6d6b63;">What does it taste like? The buyer has to work it out.</div>
+            </div>
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Origin and process come first</li>
+              <li>Taste is left for the buyer to guess</li>
+              <li>Jargon needs explaining to a beginner</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Taste first, details below</p>
+            <div class="cs-comparison-box cs-comparison-box--after">
+              <div style="display:flex; gap:6px; margin-bottom:10px;">
+                <span style="background:#f5e6d3; padding:4px 12px; font-size:12px;">Milk Chocolate</span>
+                <span style="background:#e8d5e8; padding:4px 12px; font-size:12px;">Hazelnut</span>
+              </div>
+              <div style="font-size:14px; margin-bottom:6px;">This delicious coffee with chocolate undertones will introduce you to specialty coffee without requiring you to take a sudden, drastic leap.</div>
+              <div style="font-size:12px; color:#6d6b63;">Minas Gerais, Brazil · Natural Process</div>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Taste chips right under the description</li>
+              <li>One plain sentence about the cup</li>
+              <li>Origin and process kept small, not removed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">One page for beginners and enthusiasts</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Beginners want plain language, while a specialty shop still has to show where its coffee comes from and how good it is.</p>
+          <p>A spec grid answers “will I like it?” first: brew method, roast, acidity and taste notes. Origin, process and plant sit below, and an SCA score of 82 adds credibility for enthusiasts.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before (typical e-shop)</p>
+            <p class="cs-comparison-sublabel">A flat list of equal-weight facts</p>
+            <div class="cs-comparison-box">
+              <div class="cs-placeholder-line" style="width:100%"></div>
+              <div class="cs-placeholder-line" style="width:90%"></div>
+              <div class="cs-placeholder-line" style="width:95%"></div>
+              <div class="cs-placeholder-line" style="width:85%"></div>
+              <div class="cs-placeholder-line" style="width:100%"></div>
+              <div class="cs-placeholder-line" style="width:75%"></div>
+            </div>
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Everything has the same weight</li>
+              <li>A beginner has to read it all to learn the taste</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Beginner facts first, expert facts below</p>
+            <div class="cs-comparison-box cs-comparison-box--after">
+              <div style="border-bottom:1px solid rgba(17,18,16,0.06); padding-bottom:12px; margin-bottom:12px;">
+                <div style="font-size:12px; color:#5b8a3c; font-weight:500; margin-bottom:6px;">FOR EVERYONE</div>
+                <div style="font-size:13px;">Milk chocolate, hazelnut</div>
+              </div>
+              <div>
+                <div style="font-size:12px; color:#6d6b63; font-weight:500; margin-bottom:6px;">FOR ENTHUSIASTS</div>
+                <div style="font-size:13px;">Minas Gerais, Brazil</div>
+              </div>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Top row: how it tastes and how to brew it</li>
+              <li>Bottom row: origin, process and plant</li>
+              <li>SCA score adds credibility for enthusiasts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Make the first purchase feel safe</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Respondents were curious about specialty coffee but afraid to spend money on beans they might not enjoy, especially acidic ones.</p>
+          <p>The smallest size is preselected, and the price and total are always visible. Verified reviews with a rating breakdown add proof from other buyers.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">A small first step</p>
+            <p class="cs-comparison-sublabel">250 g preselected, price and total always visible</p>
+            <div class="cs-comparison-box">
+              <div style="text-align:center; padding:16px 0;">
+                <div style="font-size:24px; font-weight:500;">250 g</div>
+                <div style="font-size:13px; color:#6d6b63; margin-top:6px;">CZK 215 · total on the Add to Cart button</div>
+              </div>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Smallest size (250 g) is preselected</li>
+              <li>Price is always visible</li>
+              <li>The total sits on the Add to Cart button</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Proof from other buyers</p>
+            <p class="cs-comparison-sublabel">Verified reviews with a rating breakdown</p>
+            <div class="cs-comparison-box cs-comparison-box--after">
+              <div style="display:flex; gap:8px; margin-bottom:14px;">
+                <span style="background:#111210; color:#fff; padding:6px 14px; font-size:13px; font-weight:500;">4.8 ★</span>
+                <span style="background:transparent; border:1px solid rgba(17,18,16,0.15); padding:6px 14px; font-size:13px;">124 reviews</span>
+                <span style="background:transparent; border:1px solid rgba(17,18,16,0.15); padding:6px 14px; font-size:13px;">Verified</span>
+              </div>
+              <div style="font-size:13px; color:#6d6b63;">Reviews mention taste and how easy it was to brew</div>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Rating summary and distribution at a glance</li>
+              <li>Every review carries a Verified label</li>
+              <li>Reviews mention taste and how easy it was to brew</li>
+            </ul>
+            <p style="font-size:12px; color:#6d6b63; margin-top:12px;">Reviews are sample content for this fictional shop.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Solution -->
+  <section class="cs-section">
+    <p class="section-label">The Solution</p>
+    <h2 class="cs-section-title">A product page designed around how people actually choose coffee.</h2>
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Taste-first product hero</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>Beginners couldn’t tell what a coffee tastes like from origin and variety.</p>
+          <p>Taste chips and a short description lead the page, with brew-method tags on the pack. Price, sizes and Add to Cart sit together, with 250 g preselected.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/f862482722066ea56347cdf07f363f4c.png" alt="Product page hero: pack image with brew-method tags, taste chips, sizes, price and Add to Cart" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Brew-method tags on the pack image</li>
+          <li>Taste chips under the description</li>
+          <li>Sizes and price in one place</li>
+          <li>Add to Cart shows the total</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">Specs for beginners and experts</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>One page had to work for both audiences.</p>
+          <p>A scannable grid shows brew method, roast, acidity and taste notes first. Origin, process and plant sit below, and the About text adds the story and the SCA score of 82.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/e5bfb5b73d26c13841906f39e4b0b782.png" alt="Product specifications grid and About this Coffee section with the SCA cupping score" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Brew, roast and acidity first</li>
+          <li>Origin, process and plant below</li>
+          <li>Honest About text, no overselling</li>
+          <li>SCA score for enthusiasts</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Reviews that build trust</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>The fear of paying for coffee you might not enjoy.</p>
+          <p>A rating summary and verified reviews in plain words show how the coffee tastes for other people, so a first-time buyer isn’t deciding alone.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/7615584cd7e6c874dc77d096ad729983.png" alt="Customer reviews section with rating summary and verified reviews" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Rating summary with a distribution</li>
+          <li>Verified label on every review</li>
+          <li>Reviews describe taste in plain words</li>
+          <li>Read more, or leave your own review</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Next Steps -->
+  <section class="cs-section">
+    <p class="section-label">Next Steps</p>
+    <h2 class="cs-section-title">What I'd build next.</h2>
+    <div class="cs-next-steps">
+      <div class="cs-next-card">
+        <p style="font-size:12px; color:#6d6b63; margin-bottom:8px;">Next step, not built yet</p>
+        <h3 class="cs-next-card-title">Find Your Coffee quiz</h3>
+        <p class="cs-next-card-desc">A short quiz on taste and brewing method that recommends two or three coffees, so a beginner gets a shortlist instead of a catalog.</p>
+        <img src="images/f6c0078022323038b839bb99d426d4dc.png" alt="Find Your Dream Coffee quiz: two questions about taste and brewing method" style="width:100%; height:auto; margin-top:24px; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+      </div>
+      <div class="cs-next-card">
+        <p style="font-size:12px; color:#6d6b63; margin-bottom:8px;">Next step, not built yet</p>
+        <h3 class="cs-next-card-title">Tasting set, 5 × 100 g</h3>
+        <p class="cs-next-card-desc">Five small bags in one box, so a first-time buyer can explore different tastes without committing to a full bag.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Learnings -->
+  <section class="cs-section" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:100px 360px; max-width:none;">
+    <p class="section-label">Results &amp; Learnings</p>
+    <h2 class="cs-section-title">What I took away from this project.</h2>
+    <div class="cs-learnings">
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Design for how people think, not how products are categorized</h3>
+        <p class="cs-learning-text">Coffee drinkers describe what they enjoy in sensory terms: bitter, smooth, chocolatey. Forcing them through origin and variety creates friction. Leading with taste made the page feel natural.</p>
+      </div>
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Lower the stakes to raise the curiosity</h3>
+        <p class="cs-learning-text">Respondents were curious about specialty coffee but afraid of a wrong choice. A small preselected size, honest copy and visible reviews lower that risk. A quiz and a tasting set are the next step.</p>
+      </div>
+    </div>
+    <a href="#" style="display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:14px; font-weight:500; color:#111210; text-decoration:none; border:1px solid rgba(17,18,16,0.2); border-radius:4px; padding:10px 20px;">view prototype <span style="font-size:16px;">→</span></a>
+    <div class="cs-context-bar">
+      <div class="cs-context-item"><label>Type</label><span>UX/UI Course<br>Project</span></div>
+      <div class="cs-context-item"><label>Methods</label><span>In-depth interviews (4),<br>Persona, Prototyping</span></div>
+      <div class="cs-context-item"><label>Tools</label><span>Figma, Claude Code,<br>Vercel</span></div>
+      <div class="cs-context-item"><label>Duration</label><span>4 weeks</span></div>
+    </div>
+  </section>
+
+  <footer class="cs-footer">
+    <a href="university.html" class="cs-back-link">← Previous: University Portal</a>
+    <a href="index.html#work" class="cs-back-link">Back to all projects →</a>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); mobileMenu.classList.toggle('open'); });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('active'); mobileMenu.classList.remove('open'); }));
+  </script>
+</body>
+</html>

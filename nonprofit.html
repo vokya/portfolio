@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReHračky — Case Study | Anna Vokounova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-top">
+      <a href="index.html" class="header-name">Anna Vokounova</a>
+      <span class="header-label">Product design portfolio</span>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About Me</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="mobile-menu">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About Me</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+  </div>
+  <div class="header-spacer"></div>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <p class="section-label">Case Study / Non-Profit Website</p>
+    <h1 class="cs-hero-title">Parents loved giving toys a second life. The website pushed them&nbsp;away.</h1>
+    <p class="cs-hero-subtitle">Redesigning a Czech non-profit e-commerce platform to build buyer trust, simplify toy donations, and help recirculate second-hand toys.</p>
+    <div class="cs-meta">
+      <div class="cs-meta-item"><label>Research methods</label><span>Survey (N=165), Interviews,<br>Desk Research, Heuristic analysis</span></div>
+      <div class="cs-meta-item"><label>Tools</label><span>Figma, Google Forms</span></div>
+      <div class="cs-meta-item"><label>Timeline</label><span>Master Thesis, 2026</span></div>
+      <div class="cs-meta-item"><label>Type</label><span>Non-Profit / Social Enterprise</span></div>
+    </div>
+  </section>
+
+  <style>
+    .np-scroll-frame{width:100%;max-width:720px;height:470px;overflow-y:auto;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,0.15);scrollbar-width:thin;scrollbar-color:#409973 transparent;}
+    .np-scroll-frame::-webkit-scrollbar{width:6px;}
+    .np-scroll-frame::-webkit-scrollbar-thumb{background:#409973;border-radius:3px;}
+    .np-scroll-frame img{width:100%;height:auto;display:block;}
+  </style>
+  <div style="background:#fff; margin-left:-180px; margin-right:-180px; padding:48px 180px; display:flex; flex-direction:column; align-items:center; gap:14px;">
+    <div class="np-scroll-frame">
+      <img src="images/14124484fa992f73c6e8a0792cc1bb66.jpg" alt="ReHračky homepage: donate toys, buy toys, support the project" loading="lazy">
+    </div>
+    <p style="font-size:13px; color:#6d6b63; margin:0;">Scroll inside the page to explore</p>
+  </div>
+
+  <div class="cs-divider"></div>
+
+  <!-- Challenge -->
+  <section class="cs-section">
+    <p class="section-label">The Challenge</p>
+    <div class="cs-two-col">
+      <p class="cs-statement">79% loved the mission. But 40% didn't even know they could get a&nbsp;refund.</p>
+      <div class="cs-detail">
+        <p>Young mothers struggled with poor navigation, missing filters, and cart timeouts that made items vanish mid-checkout.</p>
+        <p>Donors couldn't find clear donation steps or local drop-off locations buried in long text blocks.</p>
+        <p class="cs-constraint">Constraint: one founder, no marketing budget, no self-service tools, so the redesign had to be simple to run.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="cs-section cs-section--tight" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:60px 360px 72px; max-width:none;">
+    <p class="section-label">Survey Research / N = 165 Respondents</p>
+    <div class="cs-stats">
+      <div class="cs-stat">
+        <div class="cs-stat-num">40%</div>
+        <p class="cs-stat-desc">of users had no idea about the full money-back guarantee</p>
+      </div>
+      <div class="cs-stat">
+        <div class="cs-stat-num">33%</div>
+        <p class="cs-stat-desc">of potential users feared receiving damaged or incomplete toys</p>
+      </div>
+      <div class="cs-stat">
+        <div class="cs-stat-num">9.5%</div>
+        <p class="cs-stat-desc">cited major usability flaws in navigation and filtering of toys</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before -->
+  <section class="cs-section">
+    <p class="section-label">Before</p>
+    <p class="cs-before-title">The original site buried key information in walls of text.</p>
+    <div style="display:flex; align-items:flex-start; gap:24px; margin-top:20px; background:#DAD6CB; margin-left:-180px; margin-right:-180px; padding:48px 40px;"><img src="images/e1520d208559b2f4173b8d0daeb245da.png" alt="Original homepage" style="flex:1 1 0; min-width:0; width:100%; height:auto; display:block;"><img src="images/d3a9e4aff927bc83971eace170ffa2de.png" alt="Original "About us" page, a wall of text" style="flex:1 1 0; min-width:0; width:100%; height:auto; display:block;"><img src="images/ae86415aa4f2e1dbd77697703b3aa6bd.png" alt="Original product page" style="flex:1 1 0; min-width:0; width:100%; height:auto; display:block;"></div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Key Decisions -->
+  <section class="cs-section">
+    <p class="section-label">Key Decisions</p>
+    <h2 class="cs-section-title">Three decisions shaped the entire redesign.</h2>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Restructure navigation into three clear journeys</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Users jumped between unrelated pages just to understand what the project does. Shopping, donating and supporting were equally important but scattered across nine menu items.</p>
+          <p>I rebuilt the main menu around three intents: Shop, Donate, Support. Each one leads straight to its goal.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row" style="align-items:flex-start;">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before</p>
+            <p class="cs-comparison-sublabel">Nine menu items, all equal weight</p>
+            <!-- Decision 01 Before — Vertical menu list -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="280" height="360" rx="4" fill="#F2F0ED"/>
+                <!-- Menu header bar -->
+                <rect x="0" y="0" width="280" height="36" fill="#E8E5DE"/>
+                <rect x="16" y="13" width="60" height="10" rx="2" fill="#C6C4C2"/>
+                <rect x="204" y="11" width="14" height="14" rx="2" fill="none" stroke="#B0ADA6" stroke-width="1.5"/>
+                <rect x="224" y="11" width="14" height="14" rx="7" fill="none" stroke="#B0ADA6" stroke-width="1.5"/>
+                <rect x="248" y="14" width="16" height="2" rx="1" fill="#B0ADA6"/>
+                <rect x="248" y="19" width="16" height="2" rx="1" fill="#B0ADA6"/>
+                <!-- Menu items -->
+                <rect x="20" y="52" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="72" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Home</text>
+                <rect x="20" y="88" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="108" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">E-shop</text>
+                <rect x="20" y="124" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="144" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Donate toys</text>
+                <rect x="20" y="160" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="180" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">O nás</text>
+                <rect x="20" y="196" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="216" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Kontakt</text>
+                <rect x="20" y="232" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="252" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Blog</text>
+                <rect x="20" y="268" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="288" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Pro partnery</text>
+                <rect x="20" y="304" width="240" height="30" rx="3" fill="#E8E5DE"/>
+                <text x="36" y="324" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">FAQ</text>
+                <text x="36" y="351" font-family="Archivo, sans-serif" font-size="12" font-weight="400" fill="#2E3833">Více...</text>
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Nine items, none stands out</li>
+              <li>Shopping, donating and support mixed together</li>
+              <li>Visitors have to guess where to start</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Three clear intents</p>
+            <!-- Decision 01 After — Three green action buttons -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="280" height="360" rx="4" fill="#F7FAF7"/>
+                <!-- Buy button -->
+                <rect x="30" y="36" width="220" height="76" rx="14" fill="#409973"/>
+                <text x="140" y="68" text-anchor="middle" font-family="Archivo, sans-serif" font-size="18" font-weight="700" fill="#fff">Buy</text>
+                <text x="140" y="90" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" fill="rgba(255,255,255,0.75)">Browse &amp; buy toys</text>
+                <!-- Donate button -->
+                <rect x="30" y="128" width="220" height="76" rx="14" fill="#409973"/>
+                <text x="140" y="160" text-anchor="middle" font-family="Archivo, sans-serif" font-size="18" font-weight="700" fill="#fff">Donate</text>
+                <text x="140" y="182" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" fill="rgba(255,255,255,0.75)">Donate your toys</text>
+                <!-- Support button -->
+                <rect x="30" y="220" width="220" height="76" rx="14" fill="#409973"/>
+                <text x="140" y="252" text-anchor="middle" font-family="Archivo, sans-serif" font-size="18" font-weight="700" fill="#fff">Support</text>
+                <text x="140" y="274" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" fill="rgba(255,255,255,0.75)">Support the mission</text>
+                <!-- Small text rows below -->
+                <rect x="30" y="316" width="140" height="8" rx="2" fill="#D1E0D6"/>
+                <rect x="30" y="332" width="100" height="8" rx="2" fill="#D1E0D6"/>
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Three intents: Buy, Donate, Support</li>
+              <li>One click to each goal</li>
+              <li>Short labels with a plain hint</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">Make trust visible with condition badges</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>33% of non-users feared receiving damaged toys, and 40% didn't know the money-back guarantee existed.</p>
+          <p>I added condition badges to every product card and a guarantee banner that follows users through the journey. Trust is visible before they click.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row" style="align-items:flex-start;">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before</p>
+            <p class="cs-comparison-sublabel">Product cards with no trust cues</p>
+            <!-- Decision 02 Before — Plain product card -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="300" height="340" rx="4" fill="#F5F2F0"/>
+                <!-- Card -->
+                <rect x="40" y="30" width="220" height="280" rx="10" fill="#fff"/>
+                <!-- Image placeholder -->
+                <rect x="54" y="44" width="192" height="140" rx="6" fill="#D1E0D6"/>
+                <!-- toy icon in image area -->
+                <!-- Text bars -->
+                <rect x="54" y="200" width="150" height="12" rx="2" fill="#C6C4C2"/>
+                <rect x="54" y="220" width="100" height="10" rx="2" fill="#D5D2CC"/>
+                <!-- Price -->
+                <rect x="54" y="250" width="60" height="14" rx="2" fill="#C6C4C2"/>
+                <!-- No trust indicators -->
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>No condition info on the cards</li>
+              <li>Guarantee only on the product page</li>
+              <li>Dense walls of text</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Badges and guarantee on every card</p>
+            <!-- Decision 02 After — Product card with badge & guarantee -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="300" height="400" rx="4" fill="#F5F2F0"/>
+                <!-- Card with green border -->
+                <rect x="40" y="24" width="220" height="352" rx="10" fill="#fff" stroke="#409973" stroke-width="2"/>
+                <!-- Green condition badge -->
+                <rect x="52" y="36" width="76" height="22" rx="6" fill="#409973"/>
+                <text x="90" y="51" text-anchor="middle" font-family="Archivo, sans-serif" font-size="10" font-weight="700" fill="#fff">Functional</text>
+                <!-- Image placeholder -->
+                <rect x="54" y="66" width="192" height="130" rx="6" fill="#D1E0D6"/>
+                <!-- Text bars -->
+                <rect x="54" y="210" width="150" height="12" rx="2" fill="#C6C4C2"/>
+                <rect x="54" y="228" width="100" height="10" rx="2" fill="#D5D2CC"/>
+                <!-- Price -->
+                <rect x="54" y="252" width="60" height="14" rx="2" fill="#C6C4C2"/>
+                <!-- Guarantee section -->
+                <line x1="54" y1="280" x2="246" y2="280" stroke="#E8E5DE" stroke-width="1"/>
+                <circle cx="68" cy="300" r="8" fill="#E8F5EE" stroke="#409973" stroke-width="1.2"/>
+                <text x="64" y="304" font-family="Archivo, sans-serif" font-size="10" font-weight="700" fill="#409973">✓</text>
+                <text x="82" y="304" font-family="Archivo, sans-serif" font-size="10" font-weight="500" fill="#409973">100% satisfaction guarantee</text>
+                <circle cx="68" cy="322" r="8" fill="#E8F5EE" stroke="#409973" stroke-width="1.2"/>
+                <text x="64" y="326" font-family="Archivo, sans-serif" font-size="10" font-weight="700" fill="#409973">✓</text>
+                <text x="82" y="326" font-family="Archivo, sans-serif" font-size="10" font-weight="500" fill="#409973">Condition info badge</text>
+                <circle cx="68" cy="344" r="8" fill="#E8F5EE" stroke="#409973" stroke-width="1.2"/>
+                <text x="64" y="348" font-family="Archivo, sans-serif" font-size="10" font-weight="700" fill="#409973">✓</text>
+                <text x="82" y="348" font-family="Archivo, sans-serif" font-size="10" font-weight="500" fill="#409973">Explanation banners</text>
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Condition badge on every product</li>
+              <li>Guarantee banner follows the user</li>
+              <li>Short explanation banners</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Replace text walls with scannable visuals</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Donation instructions and support options were buried in long paragraphs nobody read.</p>
+          <p>I replaced dense text with a step-by-step "how to donate" guide, visual explainers and clear calls to action for donating and micro-patronage.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row" style="align-items:flex-start;">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before</p>
+            <p class="cs-comparison-sublabel">Long paragraphs nobody read</p>
+            <!-- Decision 03 Before — Dense text wall -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="280" height="360" rx="4" fill="#F2F0ED"/>
+                <!-- Header bar -->
+                <rect x="0" y="0" width="280" height="32" fill="#E8E5DE"/>
+                <rect x="16" y="11" width="60" height="10" rx="2" fill="#C6C4C2"/>
+                <rect x="160" y="11" width="30" height="10" rx="2" fill="#D5D2CC"/>
+                <rect x="196" y="11" width="30" height="10" rx="2" fill="#D5D2CC"/>
+                <rect x="232" y="11" width="30" height="10" rx="2" fill="#D5D2CC"/>
+                <!-- Page title -->
+                <rect x="20" y="48" width="180" height="14" rx="2" fill="#A09D96"/>
+                <!-- Dense paragraph block 1 -->
+                <rect x="20" y="76" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="88" width="230" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="100" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="112" width="200" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="124" width="235" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="136" width="220" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="148" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="160" width="180" height="7" rx="1" fill="#C6C4C2"/>
+                <!-- Dense paragraph block 2 -->
+                <rect x="20" y="184" width="140" height="12" rx="2" fill="#A09D96"/>
+                <rect x="20" y="204" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="216" width="225" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="228" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="240" width="210" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="252" width="235" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="264" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="276" width="195" height="7" rx="1" fill="#C6C4C2"/>
+                <!-- Dense paragraph block 3 -->
+                <rect x="20" y="300" width="120" height="12" rx="2" fill="#A09D96"/>
+                <rect x="20" y="320" width="240" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="332" width="230" height="7" rx="1" fill="#C6C4C2"/>
+                <rect x="20" y="344" width="200" height="7" rx="1" fill="#C6C4C2"/>
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Instructions buried in long paragraphs</li>
+              <li>Nothing to scan at a glance</li>
+              <li>No clear next action</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Steps, visuals and clear actions</p>
+            <!-- Decision 03 After — Step-by-step with clear actions -->
+            <div style="width:100%; max-width:240px; margin:16px 0;">
+              <svg viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; border-radius:4px; display:block;">
+                <rect width="280" height="360" rx="4" fill="#F7FAF7"/>
+                <!-- Three action buttons row -->
+                <rect x="16" y="20" width="76" height="32" rx="8" fill="#409973"/>
+                <text x="54" y="41" text-anchor="middle" font-family="Archivo, sans-serif" font-size="10" font-weight="600" fill="#fff">donate</text>
+                <rect x="100" y="20" width="76" height="32" rx="8" fill="#409973"/>
+                <text x="138" y="41" text-anchor="middle" font-family="Archivo, sans-serif" font-size="10" font-weight="600" fill="#fff">buy</text>
+                <rect x="184" y="20" width="80" height="32" rx="8" fill="#409973"/>
+                <text x="224" y="41" text-anchor="middle" font-family="Archivo, sans-serif" font-size="10" font-weight="600" fill="#fff">support</text>
+                <!-- Guarantee banner -->
+                
+                
+                <!-- Step cards -->
+                <!-- Step 1 -->
+                <rect x="16" y="102" width="120" height="100" rx="8" fill="#fff" stroke="#E8E5DE" stroke-width="1"/>
+                <circle cx="36" cy="122" r="12" fill="#409973"/>
+                <text x="36" y="126" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" font-weight="700" fill="#fff">1</text>
+                <circle cx="76" cy="140" r="18" fill="#D1E0D6"/>
+                <rect x="30" y="170" width="80" height="7" rx="1.5" fill="#C6C4C2"/>
+                <rect x="30" y="182" width="60" height="7" rx="1.5" fill="#D5D2CC"/>
+                <!-- Step 2 -->
+                <rect x="144" y="102" width="120" height="100" rx="8" fill="#fff" stroke="#E8E5DE" stroke-width="1"/>
+                <circle cx="164" cy="122" r="12" fill="#409973"/>
+                <text x="164" y="126" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" font-weight="700" fill="#fff">2</text>
+                <polygon points="204,124 216,148 192,148" fill="#D1E0D6"/>
+                <rect x="158" y="170" width="80" height="7" rx="1.5" fill="#C6C4C2"/>
+                <rect x="158" y="182" width="60" height="7" rx="1.5" fill="#D5D2CC"/>
+                <!-- Step 3 -->
+                <rect x="16" y="214" width="120" height="100" rx="8" fill="#fff" stroke="#E8E5DE" stroke-width="1"/>
+                <circle cx="36" cy="234" r="12" fill="#409973"/>
+                <text x="36" y="238" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" font-weight="700" fill="#fff">3</text>
+                <rect x="62" y="240" width="24" height="24" rx="2" fill="#D1E0D6"/>
+                <rect x="30" y="282" width="80" height="7" rx="1.5" fill="#C6C4C2"/>
+                <rect x="30" y="294" width="60" height="7" rx="1.5" fill="#D5D2CC"/>
+                <!-- Step 4 -->
+                <rect x="144" y="214" width="120" height="100" rx="8" fill="#fff" stroke="#E8E5DE" stroke-width="1"/>
+                <circle cx="164" cy="234" r="12" fill="#409973"/>
+                <text x="164" y="238" text-anchor="middle" font-family="Archivo, sans-serif" font-size="11" font-weight="700" fill="#fff">4</text>
+                <polygon points="204,232 212,244 196,244 204,232 208,238 200,238" fill="#D1E0D6"/>
+                <rect x="158" y="282" width="80" height="7" rx="1.5" fill="#C6C4C2"/>
+                <rect x="158" y="294" width="60" height="7" rx="1.5" fill="#D5D2CC"/>
+                <!-- Bottom labels -->
+                <rect x="16" y="330" width="60" height="8" rx="2" fill="#D1E0D6"/>
+                <rect x="84" y="330" width="50" height="8" rx="2" fill="#D1E0D6"/>
+                <rect x="142" y="330" width="60" height="8" rx="2" fill="#D1E0D6"/>
+              </svg>
+            </div>
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Step-by-step "how to donate" guide</li>
+              <li>Visual explainers instead of text</li>
+              <li>Clear actions: donate, buy, support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Solution -->
+  <section class="cs-section">
+    <p class="section-label">The Solution</p>
+    <h2 class="cs-section-title">A clearer, more trustworthy site for buyers and donors.</h2>
+
+    <!-- Solution 01 — E-shop wireframe -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Three-path navigation</h3>
+        </div>
+        <div class="cs-detail">
+          <p>Shop, Donate, or Support — three clear entry points replace the cluttered original menu. Each path leads directly to its goal without detours.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <div style="width:65%; display:flex; align-items:center; justify-content:center;">
+          <img src="images/95c43935665619182f9f40f773238a11.png" alt="Homepage with three clear paths: donate toys, buy toys, support the project" style="width:100%; height:auto; border-radius:4px; display:block;">
+        </div>
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Donate: one click</li>
+          <li>Shop: one click</li>
+          <li>Support: one click</li>
+          <li>Short menu: three links, not nine</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 02 — Trust badges -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">Trust badges and guarantee banner</h3>
+        </div>
+        <div class="cs-detail">
+          <p>Condition badges on every product, plus a guarantee banner that follows the user. This is the 100% money-back promise that 40% of users had never found.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <div style="width:65%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:24px;">
+          <img src="images/55c74e06dca2883e6eb752369d72d005.png" alt="Product page with guarantee banner, condition and quality trust points" style="width:100%; height:auto; border-radius:4px; display:block;">
+          <img src="images/e69c0338a495760db25736d900d3b7ee.jpg" alt="E-shop welcome page with guarantee, condition and electronics-checked banners" style="width:100%; height:auto; border-radius:4px; display:block;">
+        </div>
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Guarantee banner right under the menu</li>
+          <li>Same banner follows users to the shop</li>
+          <li>Plain-language guarantees next to the price</li>
+          <li>Condition badge on every toy</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 03 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Simple filters and categories</h3>
+        </div>
+        <div class="cs-detail">
+          <p>Basic filters for plushies, puzzles, building sets and price. This answers the navigation and filtering problems users flagged.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <div style="width:65%; display:flex; align-items:center; justify-content:center;">
+          <img src="images/ff11dec2bced0c43a7ff574d969dfe32.jpg" alt="E-shop with category tabs, filters for age, condition and price, and a product grid" style="width:100%; height:auto; border-radius:4px; display:block;">
+        </div>
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Basic categories</li>
+          <li>Filter by age, condition, price</li>
+          <li>Condition badge on each toy</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 04 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">04</p>
+          <h3 class="cs-decision-heading">One clear place to support</h3>
+        </div>
+        <div class="cs-detail">
+          <p>All the ways to support the project are in one visible spot, with a clear donation call to action on every page.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <div style="width:65%; display:flex; align-items:center; justify-content:center;">
+          <img src="images/c0d82928ec00c572c62adb1822a1dfa4.png" alt="Support section: become a patron, donate via QR code, or support the project in other ways" style="width:100%; height:auto; border-radius:4px; display:block;">
+        </div>
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>One place for every way to help</li>
+          <li>Monthly support as a patron</li>
+          <li>One-off gift by QR code</li>
+          <li>More ways to help, listed simply</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Learnings -->
+  <section class="cs-section" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:100px 360px; max-width:none;">
+    <p class="section-label">Results &amp; Learnings</p>
+    <h2 class="cs-section-title">What I took away from this project.</h2>
+    <div class="cs-learnings">
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Authenticity over perfection</h3>
+        <p class="cs-learning-text">In non-profit UX, authentic photography and transparent founder communication build significantly higher trust than corporate polished graphics. Test users explicitly rejected AI-generated imagery.</p>
+      </div>
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Micro-UX fixes drive macro trust</h3>
+        <p class="cs-learning-text">Discovering that 40% of users missed the money-back guarantee proved that visual badging and placement are just as critical as the feature itself. Small design decisions created outsized trust gains.</p>
+      </div>
+    </div>
+    <div class="cs-context-bar">
+      <div class="cs-context-item"><label>Type</label><span>Master's Thesis &amp;<br>Social Enterprise UX</span></div>
+      <div class="cs-context-item"><label>Methods</label><span>Survey (N=165), Interviews,<br>Desk Research, Prototyping</span></div>
+      <div class="cs-context-item"><label>Tools</label><span>Figma, Google Forms,<br>Graphic Design Tools</span></div>
+      <div class="cs-context-item"><label>Duration</label><span>5 months</span></div>
+    </div>
+  </section>
+
+  <footer class="cs-footer" style="background:#fff;">
+    <a href="index.html#work" class="cs-back-link">← Back to all projects</a>
+    <a href="university.html" class="cs-back-link">Next: University Portal →</a>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); mobileMenu.classList.toggle('open'); });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('active'); mobileMenu.classList.remove('open'); }));
+  </script>
+</body>
+</html>

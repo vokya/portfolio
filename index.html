@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anna Vokounova — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Reset ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Archivo', sans-serif;
+      background-color: #f3f0e9;
+      color: #111210;
+      font-size: 15px;
+      font-weight: 400;
+      letter-spacing: -0.08px;
+      line-height: 24px;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* ===== Header ===== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: #f3f0e9;
+    }
+
+    .header-top {
+      height: 42px;
+      padding: 0 53px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #111210;
+    }
+
+    .header-name {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .header-label {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0px;
+    }
+
+    .header-nav {
+      height: 52px;
+      padding: 0 52px;
+      display: flex;
+      align-items: center;
+      gap: 135px;
+    }
+
+    .header-nav a {
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: -0.08px;
+      transition: opacity 0.25s ease;
+    }
+
+    .header-nav a:hover { opacity: 0.55; }
+
+    .header-spacer { height: 94px; }
+
+    /* ===== Hamburger (mobile only) ===== */
+    .hamburger {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 200;
+      width: 52px;
+      height: 42px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: #111210;
+      border-radius: 0;
+      transition: transform 0.3s ease, opacity 0.2s ease;
+    }
+
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile overlay menu */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: #f3f0e9;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 36px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-menu a {
+      font-size: 26px;
+      font-weight: 500;
+      letter-spacing: -0.5px;
+    }
+
+    /* ===== Section shared ===== */
+    .section-label {
+      font-size: 12px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #6d6b63;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+
+    .section-heading {
+      font-size: 54px;
+      font-weight: 500;
+      letter-spacing: -2.128px;
+      line-height: 58.24px;
+    }
+
+    /* ===== Hero / About Me ===== */
+    .hero {
+      padding: 48px 180px 48px;
+    }
+
+    .hero-row {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .hero-text {
+      flex: 1;
+      max-width: 480px;
+      padding-top: 10px;
+    }
+
+    .hero-text .section-heading {
+      margin-bottom: 36px;
+    }
+
+    .hero-body {
+      margin-bottom: 10px;
+    }
+
+    .hero-body:last-of-type {
+      margin-bottom: 40px;
+    }
+
+    /* Skills row */
+    .skills-row {
+      border-top: 1px solid #111210;
+      border-bottom: 1px solid #111210;
+      display: flex;
+      padding: 20px 0;
+      margin-bottom: 0;
+    }
+
+    .skills-label {
+      width: 212px;
+      flex-shrink: 0;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.026px;
+      color: #6d6b63;
+      padding-top: 3px;
+    }
+
+    .skills-value {
+      flex: 1;
+    }
+
+    /* "More about me" button */
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 12px 22px;
+      border: 1px solid #111210;
+      border-radius: 0;
+      background: transparent;
+      font-family: 'Archivo', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: -0.08px;
+      color: #111210;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-pill:hover {
+      background: #111210;
+      color: #f3f0e9;
+    }
+
+    #moreAboutBtn {
+      margin-top: 24px;
+    }
+
+    .btn-show-less {
+      margin-top: 40px;
+    }
+
+    /* Photo + floating tags */
+    .hero-photo-wrap {
+      position: relative;
+      flex-shrink: 0;
+      width: 478px;
+    }
+
+    @media (min-width: 1201px) {
+      .hero-photo-wrap { margin-left: auto; }
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 340 / 445;
+      overflow: hidden;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    /* Tags — pill shape, tilted, bubble-in on scroll */
+    .tag {
+      position: absolute;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(17, 18, 16, 0.15);
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: -0.08px;
+      line-height: 1;
+      white-space: nowrap;
+      opacity: 0;
+      transform: scale(0);
+      will-change: transform, opacity;
+      transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1),
+                  transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .tag.visible {
+      opacity: 1;
+      transform: scale(1) rotate(var(--tag-rotate, 0deg));
+    }
+
+    .tag--empathetic {
+      background: linear-gradient(to right, #c8e0b2, #f0ebb9);
+      top: 2%;
+      left: -8%;
+      --tag-rotate: -3deg;
+      transition-delay: 0s;
+    }
+
+    .tag--designer {
+      background: linear-gradient(to right, #b9c4ee, #e3d9f1);
+      top: 10%;
+      left: 30%;
+      --tag-rotate: 2deg;
+      transition-delay: 0.25s;
+    }
+
+    .tag--detail {
+      background: linear-gradient(to right, #f0c4ae, #e4c4dd);
+      top: 20%;
+      left: -4%;
+      --tag-rotate: -2deg;
+      transition-delay: 0.5s;
+    }
+
+    /* ===== Work ===== */
+    .work {
+      padding: 120px 180px;
+    }
+
+    .work .section-heading {
+      margin-bottom: 48px;
+    }
+
+    .work-grid {
+      display: flex;
+      gap: 40px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 0;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .card:hover { transform: translateY(-6px); }
+    .card:hover .card-thumb { transform: scale(1.03); }
+
+    .card-thumb {
+      position: relative;
+      width: 275px;
+      height: 183px;
+      border-radius: 0;
+      margin-bottom: 9px;
+      transition: transform 0.35s ease;
+      overflow: hidden;
+    }
+
+    .card-thumb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Abstract art always visible underneath */
+    .card-img-art {
+      z-index: 1;
+    }
+
+    /* Screenshot sits on top, hidden by default — fades in on hover */
+    .card-img-screen {
+      z-index: 2;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .card:hover .card-img-screen {
+      opacity: 1;
+    }
+
+    /* Desktop/mobile text toggle */
+    .card-desc-desktop { display: block; }
+    .card-desc-mobile  { display: none; }
+
+    .card-num {
+      font-size: 13px;
+      font-weight: 400;
+      color: #6d6b63;
+      letter-spacing: 0.026px;
+      line-height: 18.85px;
+      margin-bottom: 9px;
+    }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.5px;
+      line-height: 28px;
+      margin-bottom: 9px;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    /* ===== Contact / Footer ===== */
+    .contact {
+      padding: 120px 180px 40px;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 60px;
+    }
+
+    .contact-text { flex: 1; }
+
+    .contact-email {
+      font-size: 82px;
+      font-weight: 500;
+      letter-spacing: -4.6px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .contact-email a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+    .contact-body { margin-bottom: 6px; }
+
+    .contact-photo {
+      flex-shrink: 0;
+      width: clamp(120px, 15vw, 190px);
+    }
+
+    .contact-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .bottom-line {
+      border-top: 1px solid #111210;
+      height: 32px;
+      margin: 40px 180px 0;
+    }
+
+    /* ===== More About (expandable) ===== */
+    .more-about {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.4s ease, margin 0.4s ease;
+      margin-top: 0;
+    }
+
+    .more-about.open {
+      max-height: 2000px;
+      opacity: 1;
+      margin-top: 60px;
+    }
+
+    .btn-pill .btn-arrow {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    .btn-pill.active .btn-arrow {
+      transform: rotate(180deg);
+    }
+
+    .more-section {
+      margin-bottom: 80px;
+    }
+
+    .more-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .more-heading {
+      margin-bottom: 24px;
+    }
+
+    .more-subtitle {
+      max-width: 600px;
+      margin-bottom: 48px;
+    }
+
+    .tools-grid {
+      display: flex;
+      gap: 60px;
+    }
+
+    .tools-col {
+      flex: 1;
+    }
+
+    .tools-col-label {
+      font-size: 13px;
+      font-weight: 400;
+      color: #6d6b63;
+      letter-spacing: 0.026px;
+      margin-bottom: 12px;
+    }
+
+    .tools-list {
+      list-style: none;
+    }
+
+    .tools-list li {
+      padding: 10px 0;
+      border-top: 1px solid rgba(17, 18, 16, 0.12);
+    }
+
+    .edu-table {
+      width: 100%;
+    }
+
+    .edu-header {
+      display: flex;
+      align-items: baseline;
+      padding-bottom: 16px;
+    }
+
+    .edu-spacer {
+      width: 422px;
+      flex-shrink: 0;
+    }
+
+    .edu-col-label {
+      font-size: 13px;
+      color: #6d6b63;
+      letter-spacing: 0.026px;
+    }
+
+    .edu-row {
+      display: flex;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-top: 1px solid rgba(17, 18, 16, 0.12);
+      gap: 12px;
+    }
+
+    .edu-icon {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      border-radius: 6px;
+      overflow: hidden;
+      margin-top: 2px;
+      margin-right: 12px;
+    }
+
+    .edu-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .edu-name {
+      width: 350px;
+      flex-shrink: 0;
+    }
+
+    .edu-type {
+      display: block;
+      font-size: 12px;
+      color: #6d6b63;
+      letter-spacing: 0.026px;
+      line-height: 1.2;
+      margin-bottom: 1px;
+    }
+
+    .edu-title {
+      display: block;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .edu-desc {
+      flex: 1;
+      max-width: 340px;
+    }
+
+    /* ===== Responsive — Tablet ===== */
+    @media (max-width: 1200px) {
+      .hero { padding: 70px 80px 60px; }
+      .work { padding: 80px 80px; }
+      .contact { padding: 80px 80px 32px; }
+      .bottom-line { margin: 32px 80px 0; }
+
+      .header-top { padding: 0 32px; }
+      .header-nav { padding: 0 32px; gap: 60px; }
+
+      .hero-photo-wrap { width: 380px; }
+
+      .section-heading { font-size: 42px; letter-spacing: -1.6px; line-height: 47px; }
+      .contact-email { font-size: 58px; letter-spacing: -3px; }
+
+      .work-grid { flex-direction: column; gap: 40px; }
+      .card { max-width: 400px; }
+      .card-thumb { width: 275px; height: 183px; }
+
+      .edu-name { width: 350px; }
+      .edu-spacer { width: 350px; }
+      .skills-label { width: 140px; }
+
+      .hero-row { flex-direction: column; gap: 32px; }
+      .hero-text { max-width: 480px; padding-top: 0; }
+      .hero-photo-wrap { width: 60%; max-width: 320px; }
+    }
+
+    /* ===== Responsive — Mobile ===== */
+    @media (max-width: 768px) {
+      /* Header */
+      .header-top { padding: 0 20px; flex-direction: row-reverse; }
+      .header-label { display: none; }
+      .header-nav { display: none; }
+      .hamburger { display: flex; }
+      .header-spacer { height: 42px; }
+
+      /* Hero */
+      .hero { padding: 32px 24px 48px; }
+
+      .hero-row {
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      .hero-text {
+        max-width: 100%;
+        padding-top: 0;
+      }
+
+      .section-heading {
+        font-size: 30px;
+        letter-spacing: -1.2px;
+        line-height: 33px;
+      }
+
+      .hero-text .section-heading { margin-bottom: 24px; }
+
+      .hero-photo-wrap { width: 100%; }
+
+      .tag {
+        font-size: 12px;
+        padding: 8px 16px;
+      }
+
+      .tag--empathetic { left: -5px; top: 2%; }
+      .tag--designer   { left: 25%;  top: 10%; }
+      .tag--detail     { left: -2px; top: 20%; }
+
+      .skills-row {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .skills-label { width: auto; }
+
+
+      /* More about */
+      .more-about.open { margin-top: 40px; }
+      .more-heading { font-size: 26px; line-height: 30px; }
+      .more-subtitle { font-size: 16px; line-height: 25px; }
+      .tools-grid { flex-direction: column; gap: 32px; }
+      .edu-header { display: none; }
+      .edu-row { flex-direction: column; gap: 12px; }
+      .edu-name { width: auto; padding-left: 0; }
+
+      /* Work */
+      .work { padding: 48px 24px; }
+
+      .work .section-heading { margin-bottom: 32px; }
+
+      .work-grid {
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .card-thumb {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 2;
+      }
+
+      .card-title { font-size: 22px; letter-spacing: -0.5px; }
+      .card-desc  { font-size: 16px; line-height: 25px; }
+
+      /* Mobile: always show screenshot, hide abstract art */
+      .card-img-art    { opacity: 0; }
+      .card-img-screen { opacity: 1; }
+
+      /* Mobile: show mobile text, hide desktop text */
+      .card-desc-desktop { display: none; }
+      .card-desc-mobile  { display: block; }
+
+      /* Contact */
+      .contact { padding: 48px 24px 24px; }
+
+      .contact-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+      }
+
+      .contact-email {
+        font-size: 30px;
+        letter-spacing: -1.2px;
+      }
+
+      .contact-body { font-size: 16px; line-height: 25px; }
+
+      .contact-photo {
+        width: 45%;
+        max-width: 190px;
+      }
+
+      .bottom-line { margin: 24px 24px 0; }
+    }
+
+    /* ===== Small mobile ===== */
+    @media (max-width: 400px) {
+      .contact-email { font-size: 24px; letter-spacing: -0.8px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header-top">
+      <span class="header-name">Anna Vokounova</span>
+      <span class="header-label">Product design portfolio</span>
+    </div>
+    <nav class="header-nav">
+      <a href="#work">Work</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+      <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
+
+  <!-- Hamburger button (mobile) -->
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Mobile overlay -->
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#work">Work</a>
+    <a href="#about">About Me</a>
+    <a href="#contact">Contact</a>
+    <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+  </nav>
+
+  <div class="header-spacer"></div>
+
+  <!-- ==================== HERO / ABOUT ME ==================== -->
+  <section class="hero" id="about">
+    <p class="section-label">About Me</p>
+    <div class="hero-row">
+      <div class="hero-text">
+        <h1 class="section-heading">Branding taught me how things should look. UX taught me how they should&nbsp;work.</h1>
+        <p class="hero-body">I'm Anna, a junior UX/UI and Product Designer from Czechia. My background is in branding and marketing, but I've always been more curious about why things work, how people interact with them, and what the evidence tells us.</p>
+        <p class="hero-body">I enjoy breaking down complicated problems, turning confusing flows into intuitive experiences, and testing ideas with real people. I use AI to explore and work smarter, but what matters most to me is creating digital experiences that are genuinely useful.</p>
+        <p class="hero-body">Open to junior product design opportunities · Happy to relocate</p>
+        <div class="skills-row">
+          <div class="skills-label">Skills</div>
+          <div class="skills-value">UX research (interviews, surveys, usability testing), interface and interaction design, design systems, product and marketing thinking, prototyping in Figma and&nbsp;basic code.</div>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo">
+          <img src="assets/hero-photo.png" alt="Anna Vokounova sitting on a chair" width="478" height="626">
+        </div>
+        <span class="tag tag--empathetic">Empathetic</span>
+        <span class="tag tag--designer">Junior product designer</span>
+        <span class="tag tag--detail">Detail-oriented</span>
+      </div>
+    </div>
+
+    <button class="btn-pill" id="moreAboutBtn" type="button">More about me&ensp;<span class="btn-arrow">↓</span></button>
+
+    <!-- Tools & Education (expandable) -->
+    <div class="more-about" id="moreAbout">
+      <div class="more-section">
+        <p class="section-label">tools and methods</p>
+        <h2 class="section-heading more-heading">Tools &amp; Methods</h2>
+        <p class="more-subtitle">These are the tools I reach for most. I pick up new ones whenever a project needs them, and I keep up with what's new in AI.</p>
+        <div class="tools-grid">
+          <div class="tools-col">
+            <p class="tools-col-label">Design with</p>
+            <ul class="tools-list">
+              <li>Figma</li>
+              <li>Claude Ai</li>
+              <li>Adobe Suite</li>
+            </ul>
+          </div>
+          <div class="tools-col">
+            <p class="tools-col-label">Methods</p>
+            <ul class="tools-list">
+              <li>User interviews</li>
+              <li>Surveys</li>
+              <li>Heuristic evaluation</li>
+              <li>Usability testing</li>
+              <li>Information architecture</li>
+              <li>Prototyping</li>
+              <li>Design systems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="more-section">
+        <p class="section-label">education and certification</p>
+        <h2 class="section-heading more-heading">Education and certification</h2>
+        <div class="edu-table">
+          <div class="edu-header">
+            <span class="edu-spacer"></span>
+            <span class="edu-col-label">What I've learnt</span>
+          </div>
+          <div class="edu-row">
+            <div class="edu-icon"><img src="images/38cca2c0825cabcf011ab053d6b1261c.png" alt="SKVOT" width="36" height="36"></div>
+            <div class="edu-name">
+              <span class="edu-type">In person Course · 2026</span>
+              <span class="edu-title">UX design course, SKVOT</span>
+            </div>
+            <p class="edu-desc">The UX process from start to finish: understanding users, mapping flows, wireframing and testing ideas before polishing the UI.</p>
+          </div>
+          <div class="edu-row">
+            <div class="edu-icon"><img src="images/bf239626d1d31fa3b7cbc3df8349becd.png" alt="Domestica" width="36" height="36"></div>
+            <div class="edu-name">
+              <span class="edu-type">Online Course</span>
+              <span class="edu-title">Figma from 0 to 100, Domestica</span>
+            </div>
+            <p class="edu-desc">Figma in depth: auto layout, components, variants and prototyping, so my designs are structured and ready for handoff.</p>
+          </div>
+          <div class="edu-row">
+            <div class="edu-icon"><img src="images/686b19d34f1baa7439afff8794637d03.png" alt="University" width="36" height="36"></div>
+            <div class="edu-name">
+              <span class="edu-type">Master's degree</span>
+              <span class="edu-title">Creative Marketing and Communication</span>
+            </div>
+            <p class="edu-desc">How brands plan and tell their story: communication strategy, campaigns and turning creative ideas into messages that reach a real audience.</p>
+          </div>
+          <div class="edu-row">
+            <div class="edu-icon"><img src="images/79b194d8eb07931f7b40e91e5ab96199.png" alt="University" width="36" height="36"></div>
+            <div class="edu-name">
+              <span class="edu-type">Bachelor's degree</span>
+              <span class="edu-title">Media and Graphic Design</span>
+            </div>
+            <p class="edu-desc">The foundations of my craft: typography, layout, colour and visual storytelling, plus media psychology and marketing communication.</p>
+          </div>
+          <div class="edu-row">
+            <div class="edu-icon"><img src="images/1da04b18bfcbb9e7f44fee1ad6c9a9fe.png" alt="Codecamp" width="36" height="36"></div>
+            <div class="edu-name">
+              <span class="edu-type">Online course</span>
+              <span class="edu-title">HTML and CSS codecamp</span>
+            </div>
+            <p class="edu-desc">How websites are actually built: page structure, styling and responsive layout, so I design with developers in mind.</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn-pill btn-show-less" id="showLessBtn" type="button">Show less&ensp;<span class="btn-arrow">↑</span></button>
+    </div>
+  </section>
+
+  <!-- ==================== WORK ==================== -->
+  <section class="work" id="work">
+    <p class="section-label">Work</p>
+    <h2 class="section-heading">Take a look at my work</h2>
+    <div class="work-grid">
+
+      <a class="card" href="nonprofit.html">
+        <div class="card-thumb" style="background:#fff;">
+          <img class="card-img-art" src="assets/thumb-01.png" alt="Non-profit website — abstract gradient" width="275" height="183">
+          <img class="card-img-screen" src="images/95c43935665619182f9f40f773238a11.png" alt="ReHračky website screenshot" width="275" height="183" style="object-fit:contain; padding:18px;">
+        </div>
+        <p class="card-num">01</p>
+        <h3 class="card-title">Non-profit website</h3>
+        <p class="card-desc">Designing clear paths and visible trust signals for a Czech second-hand toy shop.</p>
+      </a>
+
+      <a class="card" href="university.html">
+        <div class="card-thumb" style="background:#1a1a1a;">
+          <img class="card-img-art" src="assets/thumb-02.png" alt="University portal — abstract gradient" width="275" height="183">
+          <img class="card-img-screen" src="images/58f26955c490e480f85041db378d6a2b.png" alt="University student portal screenshot" width="275" height="183" style="object-fit:cover; object-position:top center; padding:18px;">
+        </div>
+        <p class="card-num">02</p>
+        <h3 class="card-title">University student portal</h3>
+        <p class="card-desc card-desc-desktop">Redesigning a Czech university student portal to reduce cognitive load for graduates.</p>
+        <p class="card-desc card-desc-mobile">Redesigning a Czech university student portal to reduce cognitive load for graduates.</p>
+      </a>
+
+      <a class="card" href="coffee.html">
+        <div class="card-thumb" style="background:#0A5C3C;">
+          <img class="card-img-art" src="assets/thumb-03.png" alt="Coffee shop — abstract gradient" width="275" height="183">
+          <img class="card-img-screen" src="images/df8d321d648ab8f7e0bf5bfd238057d2.png" alt="Cuafi roastery product page screenshot" width="275" height="183" style="object-fit:contain; padding:18px;">
+        </div>
+        <p class="card-num">03</p>
+        <h3 class="card-title">Specialty coffee shop</h3>
+        <p class="card-desc card-desc-desktop">Designing a product page for a fictional coffee roastery that helps both casual and experienced coffee lovers find the right beans.</p>
+        <p class="card-desc card-desc-mobile">Designing a product page for a fictional coffee roastery that helps both casual and experienced coffee lovers find the right beans.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact" id="contact">
+    <p class="section-label">Contact</p>
+    <div class="contact-row">
+      <div class="contact-text">
+        <p class="contact-email"><a href="mailto:vokounova.anna@seznam.cz">vokounova.anna@seznam.cz</a></p>
+        <p class="contact-body" style="margin-bottom: 4px;"><a href="https://www.linkedin.com/in/anna-vokounov%C3%A1-b67218269/" target="_blank" rel="noopener" style="text-decoration: underline;">LinkedIn</a></p>
+        <p class="contact-body">Junior UX researcher and UI designer based in Prague, open to relocate.</p>
+        <p class="contact-body"><strong>Open to new opportunities&nbsp;— feel free to reach out!</strong></p>
+      </div>
+      <div class="contact-photo">
+        <img src="assets/contact-photo.png" alt="Anna Vokounova" width="379" height="347">
+      </div>
+    </div>
+  </section>
+
+  <div class="bottom-line"></div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    /* — Hamburger menu — */
+    const burger = document.getElementById('hamburger');
+    const overlay = document.getElementById('mobileMenu');
+    const overlayLinks = overlay.querySelectorAll('a');
+
+    function toggleMenu() {
+      const opening = !burger.classList.contains('active');
+      burger.classList.toggle('active');
+      overlay.classList.toggle('open');
+      overlay.setAttribute('aria-hidden', !opening);
+      document.body.style.overflow = opening ? 'hidden' : '';
+    }
+
+    function closeMenu() {
+      burger.classList.remove('active');
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    burger.addEventListener('click', toggleMenu);
+    overlayLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+    /* — More about me toggle — */
+    const moreBtn = document.getElementById('moreAboutBtn');
+    const moreSection = document.getElementById('moreAbout');
+
+    const showLessBtn = document.getElementById('showLessBtn');
+
+    function openMore() {
+      moreSection.classList.add('open');
+      moreBtn.classList.add('active');
+      moreBtn.style.display = 'none';
+    }
+
+    function closeMore() {
+      moreSection.classList.remove('open');
+      moreBtn.classList.remove('active');
+      moreBtn.style.display = '';
+      moreBtn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    moreBtn.addEventListener('click', function () {
+      if (moreSection.classList.contains('open')) {
+        closeMore();
+      } else {
+        openMore();
+      }
+    });
+
+    showLessBtn.addEventListener('click', function () {
+      closeMore();
+    });
+
+    /* — Tags bubble-in on scroll — */
+    const heroWrap = document.querySelector('.hero-photo-wrap');
+    const tags = document.querySelectorAll('.tag');
+    if (heroWrap && tags.length) {
+      const tagObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            tags.forEach(tag => tag.classList.add('visible'));
+          } else {
+            tags.forEach(tag => tag.classList.remove('visible'));
+          }
+        });
+      }, { threshold: 0.3 });
+      tagObserver.observe(heroWrap);
+    }
+
+    /* — Smooth-scroll offset for fixed header — */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const id = this.getAttribute('href');
+        if (id === '#') return;
+        const target = document.querySelector(id);
+        if (!target) return;
+        e.preventDefault();
+        const headerH = document.querySelector('.header').offsetHeight;
+        const y = target.getBoundingClientRect().top + window.pageYOffset - headerH - 20;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>

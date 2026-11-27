@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UIS Portal — Case Study | Anna Vokounova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-top">
+      <a href="index.html" class="header-name">Anna Vokounova</a>
+      <span class="header-label">Product design portfolio</span>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About Me</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="mobile-menu">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About Me</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="https://drive.google.com/file/d/1UVh2h9Hxv0TK6Yz7ctdCHEKxeLgwyhYA/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+  </div>
+  <div class="header-spacer"></div>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <p class="section-label">Case Study / University Student Portal</p>
+    <h1 class="cs-hero-title">Everything graduates need is there. Finding it is another&nbsp;story.</h1>
+    <p class="cs-hero-subtitle">Redesigning a Czech university student portal to simplify document access, fix confusing study-period switching, and reduce cognitive load for graduates.</p>
+    <div class="cs-meta">
+      <div class="cs-meta-item"><label>Research methods</label><span>Heuristic analysis,<br>Usability testing (N=5)</span></div>
+      <div class="cs-meta-item"><label>Tools</label><span>Figma, Vercel prototype</span></div>
+      <div class="cs-meta-item"><label>Timeline</label><span>Independent Case Study, 2026</span></div>
+      <div class="cs-meta-item"><label>Type</label><span>University / Edu-tech</span></div>
+    </div>
+    <a href="https://uisvskktestcom.vercel.app/#" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; margin-top:32px; font-size:14px; font-weight:500; color:#111210; text-decoration:none; border:1px solid rgba(17,18,16,0.2); border-radius:4px; padding:10px 20px;">view prototype <span style="font-size:16px;">→</span></a>
+  </section>
+
+  <div style="background:#1a1a1a; margin-left:-180px; margin-right:-180px; padding:48px 180px; display:flex; justify-content:center;">
+    <img src="images/77e20a002447278118de5ff582c0d4f1.png" alt="University student portal — graduate dashboard redesign" style="width:100%; max-width:720px; height:auto; border-radius:8px; box-shadow:0 8px 32px rgba(0,0,0,0.4);" loading="lazy">
+  </div>
+
+  <div class="cs-divider"></div>
+
+  <!-- Challenge -->
+  <section class="cs-section">
+    <p class="section-label">The Challenge</p>
+    <div class="cs-two-col">
+      <p class="cs-statement">Graduates need about five things from the portal, mostly documents. The portal made each one hard to find.</p>
+      <div class="cs-detail">
+        <p>Graduates struggled to distinguish bachelor's data from master's data. The study-period indicator was difficult to locate, inconsistently applied, and sometimes missing altogether.</p>
+        <p>Duplicate menu items, such as "My Studies" and "Information About My Studies," caused confusion and led users into repetitive navigation loops with no clear way forward.</p>
+        <p>Items that no longer apply to graduates, such as submissions and course evaluations, still appeared at full weight.</p>
+        <p class="cs-constraint">Constraint: the portal is a production university system. This redesign is a concept that rethinks the graduate experience within the existing tech stack.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="cs-section cs-section--tight" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:60px 360px 72px; max-width:none;">
+    <p class="section-label">Research / Heuristic Analysis + 2 Rounds of Task-Based Usability Testing (N = 5)</p>
+    <div class="cs-stats">
+      <div class="cs-stat">
+        <div class="cs-stat-num">8</div>
+        <p class="cs-stat-desc">usability issues found in the heuristic analysis of the original portal, 3 of them high-severity</p>
+      </div>
+      <div class="cs-stat">
+        <div class="cs-stat-num">3</div>
+        <p class="cs-stat-desc">critical navigation problems confirmed when 5 graduates tested the original: invisible switch, no breadcrumbs, duplicate items</p>
+      </div>
+      <div class="cs-stat">
+        <div class="cs-stat-num">4</div>
+        <p class="cs-stat-desc">refinements after retesting the redesign</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before -->
+  <section class="cs-section">
+    <p class="section-label">Before</p>
+    <p class="cs-before-title">The original portal treated every item with equal weight.</p>
+    <div style="display:flex; padding:33px 22px 0 46px; justify-content:flex-end; align-items:flex-start; gap:24px; margin-top:20px; background:#DAD6CB; margin-left:-180px; margin-right:-180px; padding-left:180px; padding-right:180px;">
+      <img src="images/07e724c629c41b2ae226e1997a9d1293.png" alt="Original portal — My College page showing studies list and support icons" style="flex:1; min-width:0; height:420px; object-fit:cover; object-position:top left; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+      <img src="images/0ad14f8bd699b9beddb7931f30df2f7d.png" alt="Original portal — E-study record showing course grades table" style="flex:1; min-width:0; height:420px; object-fit:cover; object-position:top left; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Key Decisions -->
+  <section class="cs-section">
+    <p class="section-label">Key Decisions</p>
+    <h2 class="cs-section-title">Three decisions shaped the entire redesign.</h2>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Rebuild the information architecture around what graduates actually use</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Testing of the original showed duplicate items, unclear wording, and no difference between frequent and rare actions.</p>
+          <p>I simplified navigation into six clear sections and moved key features (documents, grades, thesis) to the top level for easier access. Visually suppressed inactive items, added breadcrumbs, and created a graduate profile overview with shortcuts to frequent tasks.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row" style="align-items:flex-start;">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">Before</p>
+            <p class="cs-comparison-sublabel">24 items · 3 levels</p>
+            <img src="images/c3ec32b4b8efb97044b526be2740f6ca.svg" alt="Original IA: 24 items in 3 levels" style="width:100%; height:auto; margin:16px 0;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Documents buried under Financing</li>
+              <li>Repeated names: My study / Information about my study, Where to turn / Contact center</li>
+              <li>Four near-identical overview pages</li>
+              <li>Inactive items shown at full weight</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">6 sections · 2 levels</p>
+            <img src="images/cf74473bec11d64be0807b48a5880233.svg" alt="Redesigned IA: 6 sections in 2 levels" style="width:100%; height:auto; margin:16px 0;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--good">
+              <li>6 sections, 2 levels deep</li>
+              <li>One clear name and one place for every item</li>
+              <li>Documents are a top-level section</li>
+              <li>Inactive items are dimmed, not removed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">Make the study period always visible</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>In the test of the original, 5 of 5 graduates couldn't tell which study period was active.</p>
+          <p>I added a study-period switcher in the same place on every page, so users always know which study they're looking at.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row" style="align-items:flex-start;">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label cs-comparison-label--before">Before</p>
+            <p class="cs-comparison-sublabel">5 of 5 graduates couldn't tell which study period was active</p>
+            <img src="images/8e5e0acf0dd8a5a0337a80a0f7e02510.png" alt="Original portal: study period selector buried in settings" style="width:100%; height:auto; margin:16px 0; border:1px solid rgba(0,0,0,0.08); border-radius:4px;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Inconsistent switch across pages</li>
+              <li>No clear indication of where you are</li>
+              <li>Small field, easy to miss</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">One switcher, same place on every page</p>
+            <img src="images/8144c20d8447c8bffcec5e7579c46247.svg" alt="Redesigned: always-visible study period switcher in header" style="width:100%; height:auto; margin:16px 0;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Always visible dropdown</li>
+              <li>Shows current period clearly</li>
+              <li>Same place on every page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-decision">
+      <div class="cs-decision-top">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Put documents first</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">From insight:</p>
+          <p>Getting documents is what graduates come for, but they were buried in menus next to items that no longer apply to them.</p>
+          <p>I made documents a top-level section with clear download cues, and added an overview page with shortcuts to the most frequent tasks.</p>
+        </div>
+      </div>
+      <div class="cs-comparison">
+        <div class="cs-comparison-row">
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label cs-comparison-label--before">Before</p>
+            <p class="cs-comparison-sublabel">Document storage: 3 clicks deep</p>
+            <img src="images/82e7d462272a286c1a50ada6126148d7.svg" alt="Original portal: documents buried 3 levels deep under menus" style="width:100%; height:auto; margin:16px 0;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--bad">
+              <li>Documents are 3 clicks deep</li>
+              <li>Mixed in with finance and inactive items</li>
+              <li>No shortcut from the start page</li>
+            </ul>
+          </div>
+          <div class="cs-comparison-arrow">→</div>
+          <div class="cs-comparison-col">
+            <p class="cs-comparison-label">After</p>
+            <p class="cs-comparison-sublabel">Documents: 1 click from the overview</p>
+            <img src="images/df3f397df431dadaee157043facafc7e.svg" alt="Redesigned: quick actions with documents as top-level section" style="width:100%; height:auto; margin:16px 0;" loading="lazy">
+            <ul class="cs-check-list cs-check-list--good">
+              <li>Documents are a top-level section</li>
+              <li>One click from the overview</li>
+              <li>Shortcuts to the most frequent tasks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Solution -->
+  <section class="cs-section">
+    <p class="section-label">The Solution</p>
+    <h2 class="cs-section-title">A clearer, more navigable portal built around graduate needs.</h2>
+    <!-- Solution 01 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">01</p>
+          <h3 class="cs-decision-heading">Rebuilt information architecture</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>Duplicate menu items, unclear names and no sense of where you are.</p>
+          <p>Documents, results, thesis and finance are top-level sections, shown as quick-action cards. Breadcrumbs and a highlighted card show where you are.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/db4c4049080ac0069f75c65ebb0a9f53.png" alt="Redesigned portal: documents page with quick-action cards and breadcrumbs" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Breadcrumbs show where you are</li>
+          <li>Top-level sections as cards</li>
+          <li>Active section highlighted</li>
+          <li>Same cards on every subpage</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 02 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">02</p>
+          <h3 class="cs-decision-heading">Study switcher</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>Graduates couldn't tell whether they were looking at bachelor's or master's data.</p>
+          <p>A visible switcher at the top of the page names the study you're viewing and changes it in one click.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/6e072b34aa6c4ee5d57fc0f97de6b5b6.png" alt="Redesigned portal: study switcher dropdown open showing bachelor and master options" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Current study named in the heading</li>
+          <li>Switcher shows the active study</li>
+          <li>Bachelor and master in one click</li>
+          <li>Active option highlighted in blue</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 03 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">03</p>
+          <h3 class="cs-decision-heading">Document hub</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>Documents were buried and mixed in with finance items.</p>
+          <p>All documents in one place. The most-used ones can be printed from the top, and every row shows its format, e-seal and a clear download button. Refined after testing.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/12d526038ff8995d33222bfea2afd591.svg" alt="Redesigned portal: document hub with filters, format icons and download buttons" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Most-used documents at the top</li>
+          <li>Filters by study and period</li>
+          <li>Format and e-seal visible</li>
+          <li>Clear download button on every row</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Solution 04 -->
+    <div class="cs-solution-block">
+      <div class="cs-solution-header">
+        <div>
+          <p class="cs-decision-num">04</p>
+          <h3 class="cs-decision-heading">Graduate overview</h3>
+        </div>
+        <div class="cs-detail">
+          <p class="cs-insight-label">Solves:</p>
+          <p>Graduates only need a handful of things, mostly documents.</p>
+          <p>A start page with your status, each study at a glance and shortcuts to the most frequent tasks.</p>
+        </div>
+      </div>
+      <div class="cs-solution-visual">
+        <img src="images/8609b7cc378d324e5cc17f6391f1cb53.svg" alt="Redesigned portal: graduate overview with study status badges and quick links" style="width:65%; height:auto; border-radius:4px; border:1px solid rgba(0,0,0,0.08);" loading="lazy">
+        <ul class="cs-check-list cs-check-list--good" style="flex:1;">
+          <li>Graduate profile with status</li>
+          <li>Each study with its status badge</li>
+          <li>Completed steps at a glance</li>
+          <li>One click to the study overview</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Testing & Iteration -->
+  <section class="cs-section" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:100px 360px; max-width:none;">
+    <p class="section-label">Testing &amp; Iteration</p>
+    <h2 class="cs-section-title">Same tasks, tested twice.</h2>
+    <p style="max-width:650px; margin-bottom:24px; color:#444;">I tested the original portal with graduates on realistic tasks to check my hypotheses and find new problems. After the redesign, I ran the same tasks again. The second round found smaller issues.</p>
+    <div style="padding:36px 40px; overflow-x:auto;">
+      <table class="cs-test-table">
+        <thead>
+          <tr>
+            <th>Retest found</th>
+            <th>I changed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Small text was hard to read</td>
+            <td>Larger type in menus and document lists</td>
+          </tr>
+          <tr>
+            <td>It wasn't obvious a document could be downloaded</td>
+            <td>File icons and a preview before download</td>
+          </tr>
+          <tr>
+            <td>The print/index action sat only at the bottom of the page</td>
+            <td>Added the print/index action at the top as well</td>
+          </tr>
+          <tr>
+            <td>Bachelor's and master's data looked the same</td>
+            <td>Color-code the two study levels<br><span style="font-size:12px; color:#999; font-weight:400;">Next step, not built yet</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="cs-divider"></div>
+
+  <!-- Learnings -->
+  <section class="cs-section" style="background:#fff; margin-left:-180px; margin-right:-180px; padding:100px 360px; max-width:none;">
+    <p class="section-label">Results &amp; Learnings</p>
+    <h2 class="cs-section-title">What I took away from this project.</h2>
+    <div class="cs-learnings">
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Invisible features are useless features</h3>
+        <p class="cs-learning-text">The study-period toggle existed but no user could find it. Making an existing feature visible had more impact than building something new. Placement and visibility trump functionality.</p>
+      </div>
+      <div class="cs-learning">
+        <h3 class="cs-learning-title">Fewer tasks, better design</h3>
+        <p class="cs-learning-text">Rebuilding the information architecture fixed more than any visual change could have. A nicer-looking menu on top of the same duplicates would still be confusing.</p>
+      </div>
+    </div>
+    <a href="https://uisvskktestcom.vercel.app/#" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:14px; font-weight:500; color:#111210; text-decoration:none; border:1px solid rgba(17,18,16,0.2); border-radius:4px; padding:10px 20px;">view prototype <span style="font-size:16px;">→</span></a>
+    <div class="cs-context-bar">
+      <div class="cs-context-item"><label>Type</label><span>Independent UX<br>Case Study</span></div>
+      <div class="cs-context-item"><label>Methods</label><span>Heuristic Analysis,<br>Usability Testing (N=5)</span></div>
+      <div class="cs-context-item"><label>Tools</label><span>Figma,<br>Information Architecture</span></div>
+      <div class="cs-context-item"><label>Duration</label><span>3 months</span></div>
+    </div>
+  </section>
+
+  <footer class="cs-footer">
+    <a href="nonprofit.html" class="cs-back-link">← Previous: Non-Profit Website</a>
+    <a href="coffee.html" class="cs-back-link">Next: Specialty Coffee →</a>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); mobileMenu.classList.toggle('open'); });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('active'); mobileMenu.classList.remove('open'); }));
+  </script>
+</body>
+</html>
